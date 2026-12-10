@@ -1,4 +1,24 @@
-> **13 November 2026: one product, YOEAI.** Current app and installer work uses the YOEAI name. Lite/Normal names below identify historical releases only.
+# YOEAI 3.0
+
+A local-first AI assistant for Windows.
+
+[![Download YOEAI for Windows](https://img.shields.io/badge/Download_YOEAI_for_Windows-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip)
+
+[Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261210) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/SHA256SUMS.txt)
+
+**Windows x64 · 1.53 GB · Unsigned preview · No AI models included.** Extract the ZIP and run `YOEAI-Setup.exe` with `YOEAI-Payload.zip` beside it.
+
+## Screenshots
+
+**Conversation and Create Image**
+
+<p><img src="docs/images/conversation.jpg" alt="YOEAI Conversation workspace with a local model selected" width="240"> <img src="docs/images/lite-create-image.png" alt="YOEAI Create Image workspace" width="500"></p>
+
+**Animated Infographic**
+
+![YOEAI Animated Infographic workspace with a video preview](docs/images/yoeai-library-image-ui.jpg)
+
+Screenshots are from desktop preview builds. Some controls have since changed.
 
 ## December 2026 desktop update
 
@@ -10,17 +30,11 @@ These changes have been tested in the local Windows desktop build. The [GitHub R
 - **PDF reports:** New exports include automatic page numbers and repeating table headers. The suggested filename uses the report title. The exporter lets text and tables reflow to reduce overlap.
 - **Qwen4 text chat:** The native worker supports one-token MTP for compatible text chat, with vision loading on demand in the tested configuration. A live RTX 3090 test at 24,576-token context reached 136.5 tokens/s on one short prompt. Throughput varies by prompt and hardware.
 
-> **11 November — YOEAI 3.0 development source:** [Current changes and verification](docs/RELEASE-20261111-YOEAI-3.md) and [Lite-based source](editions/lite/README.md) include automatic research, linked models, faster model switching, context presets and composer updates. **No YOEAI 3.0 installer is published.** The download links below remain historical 2.0 previews.
+> **11 November — YOEAI 3.0 development source:** [Current changes and verification](docs/RELEASE-20261111-YOEAI-3.md) and [Lite-based source](editions/lite/README.md) include automatic research, linked models, faster model switching, context presets and composer updates. The 2.0 previews are listed below for reference.
 
 > **8 November Lite update:** [Image Turbo preview](docs/RELEASE-20261108-LITE-IMAGE.md) adds local image generation to Lite. [Downloads](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview). Tested on an 8GB card; 24GB and fresh-PC image qualification remain pending.
 
 > **7 November update:** [Native GGUF & Settings preview](docs/RELEASE-20261107.md). Updated source uses embedded native llama.cpp through a private worker; no external model server is required. The older release notes below describe historical builds. New unsigned preview downloads are available from the [release page](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261107-native-preview).
-
-<p align="center"><img src="docs/images/social-preview.png" alt="YOEAI 2.0 — Your AI. Your PC. Your Rules." width="100%"></p>
-
-# YOEAI
-
-**Your AI. Your PC. Your Rules.** A local-first AI assistant for Windows.
 
 [![Windows](https://img.shields.io/badge/Windows-x64-2465ed)](docs/SETUP.md) [![Python](https://img.shields.io/badge/Python-3.13-2465ed)](requirements-build.txt) [![GPL](https://img.shields.io/badge/License-GPL--3.0--only-2465ed)](LICENSE) [![Windows checks](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml/badge.svg?branch=main)](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml) [![Status](https://img.shields.io/badge/Release-Windows_preview-blue)](docs/RELEASE-CHECKLIST.md)
 
@@ -30,7 +44,7 @@ YOEAI combines local language models, practical Windows tools and specialized Mi
 
 ## Current YOEAI build
 
-The current product is **YOEAI**, with one app and installer. The active pipeline produces `YOEAI-Setup.exe` and `YOEAI-Payload.zip`; see [candidate builds](docs/INSTALLER-CANDIDATES.md). A qualified production download is not published yet. The internal `editions/lite/source` path is retained for compatibility, not as a separate edition.
+The current product is **YOEAI**, with one app and installer. The active pipeline produces `YOEAI-Setup.exe` and `YOEAI-Payload.zip`; see [candidate builds](docs/INSTALLER-CANDIDATES.md). The December 3.0 Windows preview is available above. The internal `editions/lite/source` path is retained for compatibility, not as a separate edition.
 
 ## Historical Windows previews
 
