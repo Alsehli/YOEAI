@@ -1,5 +1,15 @@
 > **13 November 2026: one product, YOEAI.** Current app and installer work uses the YOEAI name. Lite/Normal names below identify historical releases only.
 
+## December 2026 desktop update
+
+These changes have been tested in the local Windows desktop build. The [GitHub Releases page](https://github.com/Alsehli/YOEAI/releases) lists publicly available downloads.
+
+- **Animated Infographic:** Create plan now builds the scenes and renders a preview in one step. The planner enforces exact scene counts when requested. If image review cannot confirm a generated image after a retry, the renderer can use the scene illustration and continue.
+- **Motion and typography:** The planner can choose labeled step reveals, comparison highlights, and traveling routes. Matching narration cues can drive their timing. New English scene headings use uppercase Montserrat Black, and portrait photos use a localized contrast fade behind headings.
+- **Brand and narration:** New videos can reuse a saved logo, palette, font, music, and credits. Narration starts on for new projects, with Kokoro Heart as the default English voice. In narrated videos, the logo appears in a one-second closing card after speech ends.
+- **PDF reports:** New exports include automatic page numbers and repeating table headers. The suggested filename uses the report title. The exporter lets text and tables reflow to reduce overlap.
+- **Qwen4 text chat:** The native worker supports one-token MTP for compatible text chat, with vision loading on demand in the tested configuration. A live RTX 3090 test at 24,576-token context reached 136.5 tokens/s on one short prompt. Throughput varies by prompt and hardware.
+
 > **11 November — YOEAI 3.0 development source:** [Current changes and verification](docs/RELEASE-20261111-YOEAI-3.md) and [Lite-based source](editions/lite/README.md) include automatic research, linked models, faster model switching, context presets and composer updates. **No YOEAI 3.0 installer is published.** The download links below remain historical 2.0 previews.
 
 > **8 November Lite update:** [Image Turbo preview](docs/RELEASE-20261108-LITE-IMAGE.md) adds local image generation to Lite. [Downloads](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview). Tested on an 8GB card; 24GB and fresh-PC image qualification remain pending.
