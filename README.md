@@ -16,6 +16,8 @@
 
 Infographic video export requires FFmpeg and FFprobe. Image generation, vision, narration, game, and 3D features need their own compatible components.
 
+[Full Windows setup and troubleshooting](docs/SETUP.md)
+
 ### See Animated Infographic in 30 seconds
 
 [![Watch the 30-second YOEAI infographic walkthrough](docs/images/yoeai-infographic-demo.jpg)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4)
