@@ -2,9 +2,9 @@
 
 **Create animated infographics from a brief on Windows.** YOEAI also gives you local AI chat and PDF report export.
 
-[![Download YOEAI for Windows](https://img.shields.io/badge/Download_YOEAI_for_Windows-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip)
+[![Download YOEAI for Windows](https://img.shields.io/badge/Download_YOEAI_for_Windows-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip)
 
-[Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261210) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/SHA256SUMS.txt)
+[Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261212) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/SHA256SUMS.txt)
 
 **Windows x64 · 1.53 GB · Unsigned preview · No AI models included.**
 
@@ -36,6 +36,7 @@ Infographic video export requires FFmpeg and FFprobe. Image generation, vision, 
 
 These changes have been tested in the local Windows desktop build. The [GitHub Releases page](https://github.com/Alsehli/YOEAI/releases) lists publicly available downloads.
 
+- **Startup:** The December 12 Windows preview can replace the older YOEAI desktop service when both use the same profile.
 - **Animated Infographic:** Create plan now builds the scenes and renders a preview in one step. The planner enforces exact scene counts when requested. If image review cannot confirm a generated image after a retry, the renderer can use the scene illustration and continue.
 - **Motion and typography:** The planner can choose labeled step reveals, comparison highlights, and traveling routes. Matching narration cues can drive their timing. New English scene headings use uppercase Montserrat Black, and portrait photos use a localized contrast fade behind headings.
 - **Brand and narration:** New videos can reuse a saved logo, palette, font, music, and credits. Narration starts on for new projects, with Kokoro Heart as the default English voice. In narrated videos, the logo appears in a one-second closing card after speech ends.
