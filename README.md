@@ -1,12 +1,26 @@
 # YOEAI 3.0
 
-A local-first AI assistant for Windows.
+**Create animated infographics from a brief on Windows.** YOEAI also gives you local AI chat and PDF report export.
 
 [![Download YOEAI for Windows](https://img.shields.io/badge/Download_YOEAI_for_Windows-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip)
 
 [Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/YOEAI-3.0-Windows-Preview-20261210.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261210) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261210/SHA256SUMS.txt)
 
-**Windows x64 · 1.53 GB · Unsigned preview · No AI models included.** Extract the ZIP and run `YOEAI-Setup.exe` with `YOEAI-Payload.zip` beside it.
+**Windows x64 · 1.53 GB · Unsigned preview · No AI models included.**
+
+### Get started
+
+1. Download the app-only ZIP and extract the entire folder.
+2. Run `YOEAI-Setup.exe` with `YOEAI-Payload.zip` beside it.
+3. Open YOEAI, go to **Settings**, and select a compatible local GGUF model.
+
+Infographic video export requires FFmpeg and FFprobe. Image generation, vision, narration, game, and 3D features need their own compatible components.
+
+### See Animated Infographic in 30 seconds
+
+[![Watch the 30-second YOEAI infographic walkthrough](docs/images/yoeai-infographic-demo.jpg)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4)
+
+[Download the walkthrough MP4](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4) · [YOEAI on YouTube](https://www.youtube.com/@YOEAI)
 
 ## Screenshots
 
