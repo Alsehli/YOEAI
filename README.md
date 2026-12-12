@@ -10,15 +10,13 @@ A local-first AI assistant for Windows.
 
 ## Screenshots
 
-**Conversation and Create Image**
+**Conversation**
 
-<p><img src="docs/images/conversation.jpg" alt="YOEAI Conversation workspace with a local model selected" width="240"> <img src="docs/images/lite-create-image.png" alt="YOEAI Create Image workspace" width="500"></p>
+![Current YOEAI 3.0 Conversation workspace](docs/images/yoeai-3-conversation.jpg)
 
 **Animated Infographic**
 
-![YOEAI Animated Infographic workspace with a video preview](docs/images/yoeai-library-image-ui.jpg)
-
-Screenshots are from desktop preview builds. Some controls have since changed.
+![Current YOEAI 3.0 Animated Infographic workspace with one-click planning and preview](docs/images/yoeai-3-animated-infographic.jpg)
 
 ## December 2026 desktop update
 
