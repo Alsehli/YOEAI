@@ -1,0 +1,60 @@
+diff --git a/animated_infographic.py b/animated_infographic.py
+--- a/animated_infographic.py
++++ b/animated_infographic.py
+@@ -104,7 +104,24 @@
+         from character_assets import stamps
+         from infographic_lottie import stamps as lottie_stamps
+         return dict({key:digest(scoped(root,value)) for key,value in doc['assets'].items() if value},**stamps(doc['plan'],LIBRARY_ASSETS),**lottie_stamps(doc['plan']))
+-    def current_fingerprint(self,root,doc):return 'cinema1-'+fingerprint(doc['plan'],self.assets(root,doc))
++    def current_fingerprint(self,root,doc):
++        # A WebView JSON round trip changes 1.0 to 1. Keep normal narration
++        # speed stable while still hashing every scene and current asset.
++        assets=self.assets(root,doc)
++        plan=doc['plan']
++        def key(candidate):return 'cinema1-'+fingerprint(candidate,assets)
++        previous=doc.get('exports',{}).get('preview',{}).get('fingerprint')
++        original=key(plan)
++        if previous==original:return original
++        normal=[i for i,s in enumerate(plan['scenes']) if s.get('narration',{}).get('speakingRate')==1]
++        if not normal:return original
++        candidate=copy.deepcopy(plan)
++        for i in normal:candidate['scenes'][i]['narration']['speakingRate']=1.0
++        canonical=key(candidate)
++        if not previous or previous==canonical:return canonical
++        # Older previews may have stored all normal rates as integers.
++        for i in normal:candidate['scenes'][i]['narration']['speakingRate']=1
++        return previous if key(candidate)==previous else canonical
+     def inspect(self,ident):
+         root,doc=self.project(ident);current=self.current_fingerprint(root,doc) if doc['plan']['scenes'] else None
+         preview=doc.get('exports',{}).get('preview')
+diff --git a/test_infographic_export_ready.py b/test_infographic_export_ready.py
+new file mode 100644
+--- /dev/null
++++ b/test_infographic_export_ready.py
+@@ -0,0 +1,26 @@
++import copy, tempfile, unittest
++from pathlib import Path
++from animated_infographic import Studio
++from infographic_schema import fingerprint
++
++class ExportReady(unittest.TestCase):
++    def test_browser_round_trip_and_legacy_preview(self):
++        source=Path(__file__).parent
++        with tempfile.TemporaryDirectory() as d:
++            studio=Studio(source.parent,d,source,lambda:{})
++            doc=studio.create()['project']
++            root,_=studio.project(doc['id'])
++            for i,s in enumerate(doc['plan']['scenes']):
++                s['narration']=dict(sceneId=str(i),text='Hello world',voiceProfile='inherit',speakingRate=1.0)
++            before=studio.current_fingerprint(root,doc)
++            original=copy.deepcopy(doc)
++            for s in doc['plan']['scenes']:s['narration']['speakingRate']=1
++            self.assertEqual(before,studio.current_fingerprint(root,doc))
++            legacy='cinema1-'+fingerprint(doc['plan'],studio.assets(root,doc))
++            original['exports']={'preview':{'fingerprint':legacy}}
++            self.assertEqual(legacy,studio.current_fingerprint(root,original))
++            doc['exports']={'preview':{'fingerprint':before}}
++            doc['plan']['scenes'][0]['narration']['speakingRate']=1.1
++            self.assertNotEqual(before,studio.current_fingerprint(root,doc))
++            doc['plan']['scenes'][0]['narration'].update(speakingRate=1,text='Revised narration')
++            self.assertNotEqual(before,studio.current_fingerprint(root,doc))

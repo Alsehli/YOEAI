@@ -6,7 +6,7 @@
 
 [Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261212) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/SHA256SUMS.txt)
 
-**Windows x64 · 1.53 GB · Unsigned preview · No AI models included.**
+**December 12, 2026 preview · Windows x64 · 1.53 GB · Unsigned · No AI models included.**
 
 [Windows setup](docs/SETUP.md) · [Animation examples](docs/ANIMATED-INFOGRAPHIC.md) · [Screenshots](#screenshots) · [Report a bug](https://github.com/Alsehli/YOEAI/issues/new/choose)
 
@@ -48,6 +48,7 @@ The panel produces electricity, the inverter starts converting it, and the lamp 
 
 These changes have been tested in the local Windows desktop build. The [GitHub Releases page](https://github.com/Alsehli/YOEAI/releases) lists publicly available downloads.
 
+- **Export reliability** — The December 27 desktop build keeps a completed preview ready when saving changes the normal narration speed from `1.0` to `1`. Editing the script or changing the actual speed still requires a fresh preview. [Fix, test results and source patch](docs/ANIMATED-INFOGRAPHIC.md#export-asks-for-another-preview)
 - **Scene composition** — Portrait videos can place titles and captions in quieter areas of a generated photograph. Numbered headings keep the number with the first word.
 - **Object animation** — Supported diagrams can show moving current, condensation, a silenced phone, a progress bar and a heartbeat. Narrated bar charts can highlight each matching row as its label is spoken.
 - **Startup:** The December 12 Windows preview can replace the older YOEAI desktop service when both use the same profile.
