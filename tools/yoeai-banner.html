@@ -1,0 +1,60 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI";color:#10234b}main{width:1280px;height:400px;position:relative;overflow:hidden;background:linear-gradient(110deg,#f5f9ff 4%,#eaf2ff 50%,#c7ddff);border-radius:28px}
+.copy{position:absolute;top:50%;left:72px;transform:translateY(-50%)}
+.eyebrow{display:flex;align-items:center;gap:14px;letter-spacing:3px;color:#2e59bd;font-weight:700;font-size:18px}
+.win{background:conic-gradient(#225ce2 0 0);height:21px;width:21px;clip-path:polygon(0 0,46% 0,46% 46%,0 46%,0 0,54% 0,100% 0,100% 46%,54% 46%,54% 0,0 0,0 54%,46% 54%,46% 100%,0 100%,0 54%,54% 54%,100% 54%,100% 100%,54% 100%,54% 54%,0 54%)}h1{font-size:113px;letter-spacing:-6px;margin:10px 0 18px;line-height:1.14;font-weight:750}h1 span{color:#285adc;font-weight:400;letter-spacing:-7px}p{font-size:36px;margin:0;font-weight:600;letter-spacing:-1px}aside{position:absolute;width:560px;height:400px;right:32px;top:50%;transform:translateY(-50%);display:grid;place-items:center}
+aside>*{position:absolute}img{height:346px;filter:drop-shadow(0px 13px 11px #0f317627)}
+.halo{width:438px;height:438px;border-radius:50%;border:2px solid #ffffffb3;background:linear-gradient(160deg,#b0caff88,#ffffff77);box-shadow:0 0 0 46px #ecf5ff45,0 0 0 48px #ffffff80,0 0 0 104px #bdd8fe3b,0 0 0 106px #ffffff91}
+.tile{display:grid;place-items:center;width:70px;height:70px;border:2px solid white;border-radius:21px;background:linear-gradient(160deg,#fff,#ecf4ff);box-shadow:0 12px 23px #29478b21}
+.tile svg{width:37px;height:37px}
+.chat{left:38px;top:94px;transform:rotate(-10deg)}
+.play{right:24px;top:181px;transform:rotate(10deg)}
+.pdf{left:67px;bottom:50px;transform:rotate(9deg)}
+.dot{width:11px;height:11px;border-radius:50%;background:#5e8ff7;top:71px;right:106px}
+.dot.b{top:228px;left:28px;background:#6bd5cd}
+.spark{font-size:40px;color:white;bottom:37px;right:89px}
+.social{height:640px;border-radius:0}
+.social h1{font-size:132px}
+.social aside{transform:translateY(-50%) scale(1.08)}
+.social p{font-size:39px}
+.social .copy:after{content:"Chat  •  PDF reports  •  Animated video";display:block;margin-top:42px;color:#465f88;font-size:26px}
+</style>
+<main>
+<aside>
+<div class=halo>
+</div>
+<i class=dot>
+</i>
+<i class="dot b">
+</i>
+<div class=spark>✦</div>
+<img src="mascot.png">
+<div class="tile play">
+<svg viewBox="0 0 36 36">
+<circle cx="18" cy="18" r="17" fill="#275ee7"/>
+<path d="M14 10L27 18L14 26Z" fill="white"/>
+</svg>
+</div>
+<div class="tile chat">
+<svg viewBox="0 0 36 36" fill="none" stroke="#2262db" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M8 4H28Q33 4 33 9V22Q33 27 28 27H15L5 33V27Q3 26 3 23V9Q3 4 8 4ZM11 12H25M11 19H20"/>
+</svg>
+</div>
+<div class="tile pdf">
+<svg viewBox="0 0 36 36" fill="none" stroke="#2262db" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6 3H21L30 12V33H6ZM20 3V13H30M12 19H24M12 25H21"/>
+</svg>
+</div>
+</aside>
+<div class=copy>
+<div class=eyebrow>
+<i class=win>
+</i>LOCAL AI FOR WINDOWS</div>
+<h1>YOEAI <span>3.0</span>
+</h1>
+<p>Your space to think and create.</p>
+</div>
+</main>
+<script>if(location.hash)document.querySelector('main').className='social'</script>

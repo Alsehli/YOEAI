@@ -1,93 +1,70 @@
-# YOEAI 3.0
+<h1 align="center"><img src="docs/images/yoeai-header.png" width="100%" alt="YOEAI 3.0 — Local AI for Windows. Your space to think and create."></h1>
 
-**Turn a short brief into an animated infographic on Windows.** Plan scenes, preview the video and export an MP4 with subtitles. You can also chat with local models and save reports as PDFs.
+<p align="center"><strong>Chat with a local model. Save a PDF report. Turn a brief into an animated video.</strong></p>
 
-[![Download YOEAI for Windows](https://img.shields.io/badge/Download_YOEAI_for_Windows-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip)
+<p align="center">
+  <a href="https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip"><img src="docs/images/download-windows.svg" alt="Download YOEAI for Windows" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4"><img src="docs/images/watch-demo.svg" alt="Watch the 30-second MP4 walkthrough" height="44"></a>
+</p>
 
-[Download the app-only installer ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip) · [Release notes](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261212) · [SHA-256 checksum](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/SHA256SUMS.txt)
+<p align="center">Windows x64 · 1.53 GB · Unsigned preview · Bring your own model<br>
+<a href="https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261212">December 12 release</a> &nbsp;·&nbsp; <a href="https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/SHA256SUMS.txt">SHA-256 checksum</a> &nbsp;·&nbsp; <a href="docs/SETUP.md">Setup guide</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@YOEAI">YouTube</a></p>
 
-**December 12, 2026 preview · Windows x64 · 1.53 GB · Unsigned · No AI models included.**
+## From a brief to a video
 
-[Windows setup](docs/SETUP.md) · [Animation examples](docs/ANIMATED-INFOGRAPHIC.md) · [Screenshots](#screenshots) · [Report a bug](https://github.com/Alsehli/YOEAI/issues/new/choose)
+> Show how sunlight powers a desk lamp. Start on a rooftop, follow the electricity through the inverter, then cut to a lamp lighting up.
 
-### Get started
+<p align="center"><img src="docs/images/solar-flow.gif" width="480" alt="Current travels from a solar panel through an inverter to a lamp. Each label appears in sequence."></p>
 
-1. Download the app-only ZIP and extract the entire folder.
-2. Run `YOEAI-Setup.exe` with `YOEAI-Payload.zip` beside it.
-3. Open YOEAI, go to **Settings**, and select a compatible local GGUF model.
+In this silent excerpt from a YOEAI export, each label appears as the narrator names the object. The inverter starts converting the current, then the lamp switches on.
 
-Infographic video export requires FFmpeg and FFprobe. Image generation, vision, narration, game, and 3D features need their own compatible components.
+**Development preview** · The object animation above was added after the December 12 download. [See the full prompt and supported animations](docs/ANIMATED-INFOGRAPHIC.md).
 
-## From sunlight to a working lamp
+<a id="screenshots"></a>
 
-![Animated diagram showing current moving from a solar panel through an inverter to a lamp that lights up](docs/images/solar-flow.gif)
+## Inside YOEAI
 
-The panel produces electricity, the inverter starts converting it, and the lamp lights up. Each label appears when the narrator names the object. This silent loop is a crop from an actual YOEAI export.
+| Conversation | Animated Infographic |
+| :--- | :--- |
+| [![Conversation workspace with model selection and message composer](docs/images/yoeai-3-conversation.jpg)](docs/images/yoeai-3-conversation.jpg) | [![Animated Infographic workspace with brief editor, narration settings and vertical preview](docs/images/yoeai-3-animated-infographic.jpg)](docs/images/yoeai-3-animated-infographic.jpg) |
+| Ask questions, work with documents and save a response as a PDF. | Describe your idea, choose **Create plan**, review the preview and export an MP4 with subtitles. |
 
-**Development preview.** The new animation and composition features shown here were tested in the desktop build after the December 12 installer was published. The download above is still the December 12 preview.
+## Get started on Windows
 
-[See the example prompt, supported animations and test results](docs/ANIMATED-INFOGRAPHIC.md)
+1. **[Download the ZIP](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-3.0-Windows-Preview-20261212.zip)** and extract the entire folder.
+2. **Run `YOEAI-Setup.exe`** with `YOEAI-Payload.zip` beside it.
+3. **Open Settings** and select a compatible local GGUF model. The download contains the app without model weights.
 
-### See Animated Infographic in 30 seconds
+Video export requires FFmpeg and FFprobe. Image generation, vision, speech, game and 3D tools need separate compatible components. Memory requirements depend on the model and context size. CUDA acceleration requires a compatible NVIDIA GPU and driver.
 
-[![Watch the 30-second YOEAI infographic walkthrough](docs/images/yoeai-infographic-demo.jpg)](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4)
+[Installation and troubleshooting](docs/SETUP.md) · [Report an issue](https://github.com/Alsehli/YOEAI/issues/new/choose)
 
-[Download the walkthrough MP4](https://github.com/Alsehli/YOEAI/releases/download/v3.0.0-preview.20261212/YOEAI-Infographic-Walkthrough.mp4) · [YOEAI on YouTube](https://www.youtube.com/@YOEAI)
+<a id="december-2026-desktop-updates"></a>
 
-## Screenshots
+## What’s new
 
-**Conversation**
+| Version | Highlights |
+| --- | --- |
+| [December 12 · Windows download](https://github.com/Alsehli/YOEAI/releases/tag/v3.0.0-preview.20261212) | Fixes startup when an older desktop service uses the same profile. Includes one-click planning and preview. |
+| [December 27 · Development build](docs/ANIMATED-INFOGRAPHIC.md) | Adapts text placement to the photo, animates parts of supported objects and highlights chart values in time with narration. |
+| [Export fix · Source patch](docs/ANIMATED-INFOGRAPHIC.md#export-asks-for-another-preview) | Keeps the preview ready when the editor saves normal narration speed as `1` instead of `1.0`. Requires matching desktop source. |
 
-![Current YOEAI 3.0 Conversation workspace](docs/images/yoeai-3-conversation.jpg)
+<details>
+<summary><strong>More desktop changes and test results</strong></summary>
 
-**Animated Infographic**
-
-![Current YOEAI 3.0 Animated Infographic workspace with one-click planning and preview](docs/images/yoeai-3-animated-infographic.jpg)
-
-## December 2026 desktop updates
-
-These changes have been tested in the local Windows desktop build. The [GitHub Releases page](https://github.com/Alsehli/YOEAI/releases) lists publicly available downloads.
-
-- **Export reliability** — The December 27 desktop build keeps a completed preview ready when saving changes the normal narration speed from `1.0` to `1`. Editing the script or changing the actual speed still requires a fresh preview. [Fix, test results and source patch](docs/ANIMATED-INFOGRAPHIC.md#export-asks-for-another-preview)
-- **Scene composition** — Portrait videos can place titles and captions in quieter areas of a generated photograph. Numbered headings keep the number with the first word.
-- **Object animation** — Supported diagrams can show moving current, condensation, a silenced phone, a progress bar and a heartbeat. Narrated bar charts can highlight each matching row as its label is spoken.
-- **Startup:** The December 12 Windows preview can replace the older YOEAI desktop service when both use the same profile.
 - **Animated Infographic:** Create plan now builds the scenes and renders a preview in one step. The planner enforces exact scene counts when requested. The desktop build draws supported abstract gradients locally. Photo review can still pause a preview if a scene repeatedly fails inspection.
 - **Motion and typography:** The planner can choose labeled step reveals, comparison highlights, and traveling routes. Matching narration cues can drive their timing. New English scene headings use uppercase Montserrat Black, and portrait photos use a localized contrast fade behind headings.
 - **Brand and narration:** New videos can reuse a saved logo, palette, font, music, and credits. Narration starts on for new projects, with Kokoro Heart as the default English voice. In narrated videos, the logo appears in a one-second closing card after speech ends.
 - **PDF reports:** New exports include automatic page numbers and repeating table headers. The suggested filename uses the report title. The exporter lets text and tables reflow to reduce overlap.
 - **Qwen4 text chat:** The native worker supports one-token MTP for compatible text chat, with vision loading on demand in the tested configuration. A live RTX 3090 test at 24,576-token context reached 136.5 tokens/s on one short prompt. Throughput varies by prompt and hardware.
 
-[![Windows](https://img.shields.io/badge/Windows-x64-2465ed)](docs/SETUP.md) [![Python](https://img.shields.io/badge/Python-3.13-2465ed)](requirements-build.txt) [![GPL](https://img.shields.io/badge/License-GPL--3.0--only-2465ed)](LICENSE) [![Windows checks](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml/badge.svg?branch=main)](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml) [![Status](https://img.shields.io/badge/Release-Windows_preview-blue)](docs/RELEASE-CHECKLIST.md)
+[Infographic test results](docs/ANIMATED-INFOGRAPHIC.md#what-was-tested) · [Release readiness](docs/RELEASE-CHECKLIST.md)
 
-[Website](https://yoeai.online) · [Setup](docs/SETUP.md) · [Release readiness](docs/RELEASE-CHECKLIST.md) · [Report a bug](https://github.com/Alsehli/YOEAI/issues/new/choose) · [Contribute](CONTRIBUTING.md) · [Wiki](https://github.com/Alsehli/YOEAI/wiki) · [Roadmap](docs/ROADMAP.md) · [Repository guide](docs/REPOSITORY-GUIDE.md)
+</details>
 
-YOEAI combines local language models, practical Windows tools and specialized Mini YOE agents in one desktop workspace. It is a personal, non-profit project created and maintained by **[Mohamed Yusuf Alsehli](https://github.com/Alsehli)**. The cream-white YOE fox is its own visual identity.
-
-## Current YOEAI build
-
-The current product is **YOEAI**, with one app and installer. The active pipeline produces `YOEAI-Setup.exe` and `YOEAI-Payload.zip`; see [candidate builds](docs/INSTALLER-CANDIDATES.md). The December 3.0 Windows preview is available above. The internal `editions/lite/source` path is retained for compatibility, not as a separate edition.
-
-## Historical Windows previews
-
-> **11 November — YOEAI 3.0 development source:** [Current changes and verification](docs/RELEASE-20261111-YOEAI-3.md) and [Lite-based source](editions/lite/README.md) include automatic research, linked models, faster model switching, context presets and composer updates. The 2.0 previews are listed below for reference.
-
-> **8 November Lite update:** [Image Turbo preview](docs/RELEASE-20261108-LITE-IMAGE.md) adds local image generation to Lite. [Downloads](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview). Tested on an 8GB card; 24GB and fresh-PC image qualification remain pending.
-
-> **7 November update:** [Native GGUF & Settings preview](docs/RELEASE-20261107.md). Updated source uses embedded native llama.cpp through a private worker; no external model server is required. The older release notes below describe historical builds. New unsigned preview downloads are available from the [release page](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261107-native-preview).
-
-[Lite Image Turbo: installer, matching source and checksums](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview) · [Normal native preview](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261107-native-preview)
-
-- Lite Image Turbo 8GB: download both Lite `.part1`–`.part2` files and `Join-Lite.ps1` into one folder. Run the joiner to reconstruct and verify the unchanged setup EXE, then run setup manually.
-- Normal 16GB: run the Normal setup EXE.
-- Verify SHA256SUMS.txt before installing. Back up your profile and preserve model files.
-
-See the [Lite-specific source and build notes](editions/lite/README.md).
-
-These are **unsigned previews**, not a newly clean-PC-qualified stable release. Models are not bundled. Read the [Lite verification and limitations](docs/RELEASE-20261108-LITE-IMAGE.md), [Normal native-preview notes](docs/RELEASE-20261107.md) and [installation guide](docs/WINDOWS-DOWNLOADS.md). Older installer qualifications apply only to their original builds.
-
-
-## What is included?
+<details>
+<summary><strong>All workspaces and optional requirements</strong></summary>
 
 | Workspace | Implemented capability | Requirements and limits |
 |---|---|---|
@@ -103,7 +80,24 @@ These are **unsigned previews**, not a newly clean-PC-qualified stable release. 
 
 Tools operate through their existing permission system. Model output is fallible; generated code, research and pseudocode need review. No claim of unattended operation while the PC is off is made.
 
-## Build and run on Windows
+</details>
+
+## Privacy and control
+
+Local chat runs on your PC. Online research sends queries to your configured provider. External links and downloads also use the network. Microphone use is explicit. Review permissions before enabling desktop automation.
+
+[Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Code signing](CODE-SIGNING.md)
+
+## For developers
+
+[![Windows checks](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml/badge.svg?branch=main)](https://github.com/Alsehli/YOEAI/actions/workflows/windows-preview.yml) [![GPL](https://img.shields.io/badge/License-GPL--3.0--only-2465ed)](LICENSE)
+
+[Repository guide](docs/REPOSITORY-GUIDE.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Wiki](https://github.com/Alsehli/YOEAI/wiki)
+
+<details>
+<summary><strong>Build and run on Windows</strong></summary>
+
+The current product is **YOEAI**, with one app and installer. The active pipeline produces `YOEAI-Setup.exe` and `YOEAI-Payload.zip`; see [candidate builds](docs/INSTALLER-CANDIDATES.md). The December 3.0 Windows preview is available above. The internal `editions/lite/source` path is retained for compatibility, not as a separate edition.
 
 The unified candidate build uses **Python 3.13 x64** and an exact clean reviewed `candidate-*` tag. Install the pinned build dependencies:
 
@@ -121,7 +115,10 @@ Output: `YOEAI-Setup.exe`, `YOEAI-Payload.zip`, provenance and checksums. The pa
 
 **Hardware:** Windows x64. Compatibility depends on the actual weights, runtime, offload/context settings and available memory. CUDA acceleration requires a compatible NVIDIA GPU and driver. Historical root source/build helpers are retained for provenance and compatibility checks; the active product build is the unified pipeline above.
 
-## Verification, with scope
+</details>
+
+<details>
+<summary><strong>Verification and test coverage</strong></summary>
 
 - Historical qualification: **384 regression tests passed** on 25 October 2026. [Detailed QA](docs/QA-20261025.md) identifies mocks, external-runtime limits and untested scenarios.
 - The preserved application source passed GitHub-hosted Windows validation, build and compiled-shell smoke checks: [recorded run](https://github.com/Alsehli/YOEAI/actions/runs/40535799989). The badge above shows the current branch result.
@@ -130,13 +127,32 @@ Output: `YOEAI-Setup.exe`, `YOEAI-Payload.zip`, provenance and checksums. The pa
 
 The Windows preview has separately documented maintainer-reported qualification. Source CI does not qualify every optional runtime or hardware configuration.
 
-## Privacy and security
+</details>
 
-Local chat uses the private-pipe native worker. Web research, external links and optional downloads have network boundaries; local-first does not mean every feature is offline. Microphone use is explicit. Read [Privacy](PRIVACY.md) and [Security](SECURITY.md) before configuring automation or exposing services.
+<details>
+<summary><strong>Earlier Windows previews and migration notes</strong></summary>
 
-## Contribute and support
+> **11 November — YOEAI 3.0 development source:** [Current changes and verification](docs/RELEASE-20261111-YOEAI-3.md) and [Lite-based source](editions/lite/README.md) include automatic research, linked models, faster model switching, context presets and composer updates. The 2.0 previews are listed below for reference.
 
-Reproducible bugs, documentation fixes, accessibility feedback and focused patches are welcome. See [Contributing](CONTRIBUTING.md), the [conduct policy](CODE_OF_CONDUCT.md) and [issue templates](https://github.com/Alsehli/YOEAI/issues/new/choose).
+> **8 November Lite update:** [Image Turbo preview](docs/RELEASE-20261108-LITE-IMAGE.md) adds local image generation to Lite. [Downloads](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview). Tested on an 8GB card; 24GB and fresh-PC image qualification remain pending.
+
+> **7 November update:** [Native GGUF & Settings preview](docs/RELEASE-20261107.md). Updated source uses embedded native llama.cpp through a private worker; no external model server is required. The older release notes below describe historical builds. New unsigned preview downloads are available from the [release page](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261107-native-preview).
+
+[Lite Image Turbo: installer, matching source and checksums](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261108-lite-image-preview) · [Normal native preview](https://github.com/Alsehli/YOEAI/releases/tag/v2.0.20261107-native-preview)
+
+- Lite Image Turbo 8GB: download both Lite `.part1`–`.part2` files and `Join-Lite.ps1` into one folder. Run the joiner to reconstruct and verify the unchanged setup EXE, then run setup manually.
+- Normal 16GB: run the Normal setup EXE.
+- Verify SHA256SUMS.txt before installing. Back up your profile and preserve model files.
+
+See the [Lite-specific source and build notes](editions/lite/README.md).
+
+These are **unsigned previews**, not a newly clean-PC-qualified stable release. Models are not bundled. Read the [Lite verification and limitations](docs/RELEASE-20261108-LITE-IMAGE.md), [Normal native-preview notes](docs/RELEASE-20261107.md) and [installation guide](docs/WINDOWS-DOWNLOADS.md). Older installer qualifications apply only to their original builds.
+
+</details>
+
+## About the project
+
+YOEAI is a personal, non-profit project created and maintained by [Mohamed Yusuf Alsehli](https://github.com/Alsehli). [Visit the project website](https://yoeai.online) or read the [community guidelines](CODE_OF_CONDUCT.md).
 
 [Optional project support](https://yoeai.online/contribute) does not buy software, access or priority service. YOEAI is a personal non-profit project, not represented as a registered charity.
 
